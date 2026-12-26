@@ -1,0 +1,714 @@
+{
+  "meta": {
+    "location": "Playa del Inglés",
+    "timezone": "Atlantic/Canary",
+    "generatedAt": "2026-12-26T12:06:43.489Z"
+  },
+  "days": [
+    {
+      "date": "2026-12-26",
+      "tides": [
+        {
+          "zeit": "02:17",
+          "typ": "Hochwasser",
+          "hoehe_m": 2.22
+        },
+        {
+          "zeit": "08:38",
+          "typ": "Niedrigwasser",
+          "hoehe_m": -0.04
+        },
+        {
+          "zeit": "14:49",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.92
+        },
+        {
+          "zeit": "20:43",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.14
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "tides": [
+        {
+          "zeit": "03:04",
+          "typ": "Hochwasser",
+          "hoehe_m": 2.19
+        },
+        {
+          "zeit": "09:27",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.03
+        },
+        {
+          "zeit": "15:38",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.83
+        },
+        {
+          "zeit": "21:30",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.22
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "tides": [
+        {
+          "zeit": "03:53",
+          "typ": "Hochwasser",
+          "hoehe_m": 2.11
+        },
+        {
+          "zeit": "10:17",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.14
+        },
+        {
+          "zeit": "16:28",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.72
+        },
+        {
+          "zeit": "22:19",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.34
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "tides": [
+        {
+          "zeit": "04:43",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.98
+        },
+        {
+          "zeit": "11:09",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.27
+        },
+        {
+          "zeit": "17:21",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.62
+        },
+        {
+          "zeit": "23:12",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.46
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "tides": [
+        {
+          "zeit": "05:37",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.81
+        },
+        {
+          "zeit": "12:05",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.41
+        },
+        {
+          "zeit": "18:20",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.53
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "tides": [
+        {
+          "zeit": "00:15",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.58
+        },
+        {
+          "zeit": "06:39",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.65
+        },
+        {
+          "zeit": "13:07",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.52
+        },
+        {
+          "zeit": "19:27",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.48
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "tides": [
+        {
+          "zeit": "01:30",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.65
+        },
+        {
+          "zeit": "07:49",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.53
+        },
+        {
+          "zeit": "14:15",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.59
+        },
+        {
+          "zeit": "20:38",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.48
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "tides": [
+        {
+          "zeit": "02:52",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.66
+        },
+        {
+          "zeit": "09:04",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.47
+        },
+        {
+          "zeit": "15:22",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.6
+        },
+        {
+          "zeit": "21:44",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.53
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "tides": [
+        {
+          "zeit": "04:04",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.61
+        },
+        {
+          "zeit": "10:11",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.47
+        },
+        {
+          "zeit": "16:20",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.57
+        },
+        {
+          "zeit": "22:39",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.6
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "tides": [
+        {
+          "zeit": "04:59",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.52
+        },
+        {
+          "zeit": "11:05",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.52
+        },
+        {
+          "zeit": "17:08",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.51
+        },
+        {
+          "zeit": "23:25",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.68
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "tides": [
+        {
+          "zeit": "05:43",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.43
+        },
+        {
+          "zeit": "11:49",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.58
+        },
+        {
+          "zeit": "17:48",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.44
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "tides": [
+        {
+          "zeit": "00:05",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.77
+        },
+        {
+          "zeit": "06:21",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.35
+        },
+        {
+          "zeit": "12:27",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.65
+        },
+        {
+          "zeit": "18:24",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.37
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "tides": [
+        {
+          "zeit": "00:41",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.85
+        },
+        {
+          "zeit": "06:56",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.29
+        },
+        {
+          "zeit": "13:02",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.7
+        },
+        {
+          "zeit": "18:58",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.31
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "tides": [
+        {
+          "zeit": "01:15",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.91
+        },
+        {
+          "zeit": "07:30",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.24
+        },
+        {
+          "zeit": "13:35",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.73
+        },
+        {
+          "zeit": "19:30",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.27
+        }
+      ]
+    },
+    {
+      "date": "2027-01-09",
+      "tides": [
+        {
+          "zeit": "01:48",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.96
+        },
+        {
+          "zeit": "08:02",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.23
+        },
+        {
+          "zeit": "14:07",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.74
+        },
+        {
+          "zeit": "20:01",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.26
+        }
+      ]
+    },
+    {
+      "date": "2027-01-10",
+      "tides": [
+        {
+          "zeit": "02:20",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.98
+        },
+        {
+          "zeit": "08:34",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.23
+        },
+        {
+          "zeit": "14:38",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.73
+        },
+        {
+          "zeit": "20:32",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.27
+        }
+      ]
+    },
+    {
+      "date": "2027-01-11",
+      "tides": [
+        {
+          "zeit": "02:51",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.96
+        },
+        {
+          "zeit": "09:05",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.26
+        },
+        {
+          "zeit": "15:10",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.71
+        },
+        {
+          "zeit": "21:03",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.31
+        }
+      ]
+    },
+    {
+      "date": "2027-01-12",
+      "tides": [
+        {
+          "zeit": "03:23",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.92
+        },
+        {
+          "zeit": "09:37",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.3
+        },
+        {
+          "zeit": "15:43",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.67
+        },
+        {
+          "zeit": "21:36",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.37
+        }
+      ]
+    },
+    {
+      "date": "2027-01-13",
+      "tides": [
+        {
+          "zeit": "03:56",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.85
+        },
+        {
+          "zeit": "10:11",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.35
+        },
+        {
+          "zeit": "16:20",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.63
+        },
+        {
+          "zeit": "22:13",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.45
+        }
+      ]
+    },
+    {
+      "date": "2027-01-14",
+      "tides": [
+        {
+          "zeit": "04:32",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.77
+        },
+        {
+          "zeit": "10:49",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.4
+        },
+        {
+          "zeit": "17:03",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.57
+        },
+        {
+          "zeit": "22:57",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.53
+        }
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "tides": [
+        {
+          "zeit": "05:16",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.67
+        },
+        {
+          "zeit": "11:37",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.47
+        },
+        {
+          "zeit": "17:57",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.52
+        },
+        {
+          "zeit": "23:54",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.61
+        }
+      ]
+    },
+    {
+      "date": "2027-01-16",
+      "tides": [
+        {
+          "zeit": "06:15",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.57
+        },
+        {
+          "zeit": "12:39",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.53
+        },
+        {
+          "zeit": "19:07",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.48
+        }
+      ]
+    },
+    {
+      "date": "2027-01-17",
+      "tides": [
+        {
+          "zeit": "01:12",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.65
+        },
+        {
+          "zeit": "07:34",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.51
+        },
+        {
+          "zeit": "13:59",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.56
+        },
+        {
+          "zeit": "20:30",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.51
+        }
+      ]
+    },
+    {
+      "date": "2027-01-18",
+      "tides": [
+        {
+          "zeit": "02:45",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.61
+        },
+        {
+          "zeit": "09:04",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.53
+        },
+        {
+          "zeit": "15:23",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.51
+        },
+        {
+          "zeit": "21:49",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.62
+        }
+      ]
+    },
+    {
+      "date": "2027-01-19",
+      "tides": [
+        {
+          "zeit": "04:07",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.47
+        },
+        {
+          "zeit": "10:22",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.63
+        },
+        {
+          "zeit": "16:33",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.4
+        },
+        {
+          "zeit": "22:53",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.79
+        }
+      ]
+    },
+    {
+      "date": "2027-01-20",
+      "tides": [
+        {
+          "zeit": "05:12",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.29
+        },
+        {
+          "zeit": "11:25",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.77
+        },
+        {
+          "zeit": "17:30",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.27
+        },
+        {
+          "zeit": "23:47",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.98
+        }
+      ]
+    },
+    {
+      "date": "2027-01-21",
+      "tides": [
+        {
+          "zeit": "06:06",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.11
+        },
+        {
+          "zeit": "12:18",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.9
+        },
+        {
+          "zeit": "18:19",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.15
+        }
+      ]
+    },
+    {
+      "date": "2027-01-22",
+      "tides": [
+        {
+          "zeit": "00:36",
+          "typ": "Hochwasser",
+          "hoehe_m": 2.15
+        },
+        {
+          "zeit": "06:55",
+          "typ": "Niedrigwasser",
+          "hoehe_m": -0.03
+        },
+        {
+          "zeit": "13:06",
+          "typ": "Hochwasser",
+          "hoehe_m": 1.99
+        },
+        {
+          "zeit": "19:04",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.06
+        }
+      ]
+    },
+    {
+      "date": "2027-01-23",
+      "tides": [
+        {
+          "zeit": "01:21",
+          "typ": "Hochwasser",
+          "hoehe_m": 2.27
+        },
+        {
+          "zeit": "07:41",
+          "typ": "Niedrigwasser",
+          "hoehe_m": -0.11
+        },
+        {
+          "zeit": "13:51",
+          "typ": "Hochwasser",
+          "hoehe_m": 2.02
+        },
+        {
+          "zeit": "19:47",
+          "typ": "Niedrigwasser",
+          "hoehe_m": 0.02
+        }
+      ]
+    }
+  ]
+}
